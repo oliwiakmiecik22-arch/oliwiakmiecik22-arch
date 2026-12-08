@@ -8,13 +8,10 @@ I explore how visual design, interaction and frontend development come together 
 ## Selected work
 
 **[THE SIP](https://github.com/oliwiakmiecik22-arch/ScrollWorld)**  
-A cinematic cocktail journey combining generated visuals, motion and scroll interaction. [Explore the experience](https://oliwiakmiecik22-arch.github.io/ScrollWorld/)
+A cinematic cocktail journey combining generated visuals, motion and scroll interaction. I directed the concept, selected the footage and shaped the interaction with AI-assisted development. [Explore the experience](https://oliwiakmiecik22-arch.github.io/ScrollWorld/)
 
 **[Seeit](https://github.com/oliwiakmiecik22-arch/seeit-movie-discovery)**  
-A Vue movie discovery application with search, movie details and locally saved favorites. [View the demo](https://seeit-moviebase-project.vercel.app)
-
-**[Spotify-Lingo](https://github.com/oliwiakmiecik22-arch/Spotify-Lingo)**  
-A collaborative language-learning project exploring music and onboarding. My documented contribution includes onboarding screens and assets; the game remains a work in progress.
+A Vue movie discovery application I built for a course assignment, with search, movie details and locally saved favorites. [View the demo](https://seeit-moviebase-project.vercel.app)
 
 ## Interests & tools
 
@@ -25,3 +22,5 @@ Figma · React · Vue · JavaScript · TypeScript · Vite · GSAP
 ## Internship
 
 I am looking for an internship where I can contribute to digital products and interactive experiences while continuing to learn.
+
+[Explore my portfolio](https://oliwia-portfolio.vercel.app/)
