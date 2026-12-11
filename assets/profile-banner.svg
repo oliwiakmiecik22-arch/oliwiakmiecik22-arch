@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="430" viewBox="0 0 1440 430" role="img" aria-labelledby="title desc">
+  <title id="title">Oliwia Kmiecik — UX/UI Designer and Creative Developer</title>
+  <desc id="desc">An editorial title card with dark typography on a warm paper background.</desc>
+  <rect width="1440" height="430" fill="#f2eee7"/>
+  <path d="M80 76h1280M80 354h1280" stroke="#beb7ac" stroke-width="1"/>
+  <text x="80" y="60" fill="#5b554f" font-family="Arial, sans-serif" font-size="16" letter-spacing="3">DESIGN · INTERACTION · CODE</text>
+  <text x="78" y="219" fill="#242221" font-family="Georgia, 'Times New Roman', serif" font-size="113" letter-spacing="-4">Oliwia Kmiecik</text>
+  <text x="84" y="282" fill="#5b554f" font-family="Arial, sans-serif" font-size="24" letter-spacing="1">UX/UI Designer &amp; Creative Developer</text>
+  <text x="80" y="393" fill="#5b554f" font-family="Arial, sans-serif" font-size="15" letter-spacing="2">SELECTED WORK  /  BELGIUM</text>
+  <circle cx="1348" cy="385" r="8" fill="#93675c"/>
+</svg>
